@@ -1,0 +1,30 @@
+:root {
+
+  /* font sizes */
+  --font-size-base: 1rem;     /* 16px */
+  --font-size-lg: 1.125rem;   /* 18px */
+
+  /* text colors */
+  --text-primary: #08060d;
+  --text-secondary: #6b6375;
+
+  /* buttons */
+  --btn-bg: #08060d;
+  --btn-text: #fff;
+}
+
+#root {
+  width: 1126px;
+  max-width: 100%;
+  margin: 0 auto;
+  text-align: center;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+body {
+  font-size: var(--font-size-base);
+  margin: 0;
+}

@@ -1,0 +1,48 @@
+.office-grid-wrapper {
+  container-type: inline-size;
+  padding: 1rem;
+}
+
+.office-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+@container (min-width: 600px) {
+  .office-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@container (min-width: 900px) {
+  .office-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.office-card {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 16px;
+
+  .office-card__name {
+    font-size: var(--font-size-lg);
+    color: var(--text-primary);
+    margin: 0 0 8px;
+  }
+
+  .office-card__address {
+    color: var(--text-secondary);
+  }
+}
+
+.office-button {
+  background-color: var(--btn-bg);
+  color: var(--btn-text);
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+}
